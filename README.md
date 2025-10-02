@@ -1,123 +1,111 @@
-<p align="center">
-  <a href="" rel="noopener">
- <img src="https://i.imgur.com/AZ2iWek.png" alt="Project logo"></a>
-</p>
-<h3 align="center">weather-app</h3>
+# 🌦️ Local Weather App
 
-<div align="center">
+A sleek and responsive **Local Weather App** built with **React** and **Vite**.  
+It automatically detects your location, fetches live weather data, and changes the background based on the current conditions.
 
-[![Hackathon](https://img.shields.io/badge/hackathon-name-orange.svg)](http://hackathon.url.com)
-[![Status](https://img.shields.io/badge/status-active-success.svg)]()
-[![GitHub Issues](https://img.shields.io/github/issues/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/pulls)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
-
-</div>
+![Weather App Screenshot](./public/screenshot.png) 
 
 ---
 
-<p align="center"> Few lines describing your project.
-    <br> 
-</p>
+## 🚀 Live Demo
+👉 [weather app](https://weather-app-livid-ten-34.vercel.app/)
 
-## 📝 Table of Contents
+---
 
-- [Problem Statement](#problem_statement)
-- [Idea / Solution](#idea)
-- [Dependencies / Limitations](#limitations)
-- [Future Scope](#future_scope)
-- [Setting up a local environment](#getting_started)
-- [Usage](#usage)
-- [Technology Stack](#tech_stack)
-- [Contributing](../CONTRIBUTING.md)
-- [Authors](#authors)
-- [Acknowledgments](#acknowledgments)
-
-## 🧐 Problem Statement <a name = "problem_statement"></a>
-
-It is useful to design and follow a specific format when writing a problem statement. While there are several options
-for doing this, the following is a simple and straightforward template often used in Business Analysis to maintain
-focus on defining the problem.
-
-- IDEAL: This section is used to describe the desired or “to be” state of the process or product. At large, this section
-  should illustrate what the expected environment would look like once the solution is implemented.
-- REALITY: This section is used to describe the current or “as is” state of the process or product.
-- CONSEQUENCES: This section is used to describe the impacts on the business if the problem is not fixed or improved upon.
-  This includes costs associated with loss of money, time, productivity, competitive advantage, and so forth.
-
-Following this format will result in a workable document that can be used to understand the problem and elicit
-requirements that will lead to a winning solution.
-
-## 💡 Idea / Solution <a name = "idea"></a>
-
-This section is used to describe potential solutions.
-
-Once the ideal, reality, and consequences sections have been
-completed, and understood, it becomes easier to provide a solution for solving the problem.
-
-## ⛓️ Dependencies / Limitations <a name = "limitations"></a>
-
-- What are the dependencies of your project?
-- Describe each limitation in detailed but concise terms
-- Explain why each limitation exists
-- Provide the reasons why each limitation could not be overcome using the method(s) chosen to acquire.
-- Assess the impact of each limitation in relation to the overall findings and conclusions of your project, and if
-  appropriate, describe how these limitations could point to the need for further research.
-
-## 🚀 Future Scope <a name = "future_scope"></a>
-
-Write about what you could not develop during the course of the Hackathon; and about what your project can achieve
-in the future.
-
-## 🏁 Getting Started <a name = "getting_started"></a>
-
-These instructions will get you a copy of the project up and running on your local machine for development
-and testing purposes. See [deployment](#deployment) for notes on how to deploy the project on a live system.
-
-### Prerequisites
-
-What things you need to install the software and how to install them.
-
-```
-Give examples
+## 📂 Project Structure
+```bash
+weather-app
+├── README.md
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── public
+│   └── vite.svg
+├── src
+│   ├── App.jsx   # weather app components
+│   ├── assets
+│   │   └── react.svg
+│   ├── index.css  #styling
+│   └── main.jsx    # React DOM entry point
+└── vite.config.js
 ```
 
-### Installing
+---
 
-A step by step series of examples that tell you how to get a development env running.
+## ✨ Features
 
-Say what the step will be
+- 📍 **Geolocation Detection:** Automatically detects the user’s location.  
+- 🌡️ **Live Weather Data:** Fetches real-time weather data using [FreeCodeCamp’s Weather Proxy API](https://weather-proxy.freecodecamp.rocks/).  
+- 🌤️ **Dynamic Backgrounds:** Background image updates based on weather conditions (Clear, Clouds, Rain, etc.).  
+- 🔄 **Temperature Toggle:** Switch between **°C** and **°F** with a single click.  
+- 🎨 **Responsive Design:** Works seamlessly on mobile, tablet, and desktop.  
+- ⚡ **Fast & Lightweight:** Powered by **Vite** for rapid development and build times.
 
+---
+
+## 🔥 Future Enhancements
+
+- ⌨️ Keyboard shortcuts for toggling temperature.  
+- 🌙☀️ Dark/Light mode toggle.  
+- 📈 Hourly/Daily forecast view.  
+- 🗂️ Weather history for recently searched locations.  
+- 🌎 Language and unit localization support.
+
+---
+
+## 🛠️ Installation & Setup
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/your-username/weather-app.git
+cd weather-app
 ```
-Give the example
+### 2. Install Dependcies
+```bash
+npm install
 ```
-
-And repeat
-
+### 3. Run Server
+```bash
+npm run dev
 ```
-until finished
-```
+---
+## 🌍 Deployment
+You can easily deploy to **Vercel**, **Render**, or **GitHub Pages**.
 
-## 🎈 Usage <a name="usage"></a>
+**▶ Deploy on Vercel (Recommended)**
 
-Add notes about how to use the system.
+Go to [https://vercel.com](https://vercel.com)
 
-## ⛏️ Built With <a name = "tech_stack"></a>
+Import your repository
 
-- [MongoDB](https://www.mongodb.com/) - Database
-- [Express](https://expressjs.com/) - Server Framework
-- [VueJs](https://vuejs.org/) - Web Framework
-- [NodeJs](https://nodejs.org/en/) - Server Environment
+Click **Deploy**
 
-## ✍️ Authors <a name = "authors"></a>
+---
 
-- [@kylelobo](https://github.com/kylelobo) - Idea & Initial work
+## ⚙️ Built With
+- **React** – UI library  
+- **Vite** – Lightning-fast build tool  
+- **CSS3** – Responsive styling and layout  
+- **JavaScript (ES6)** – Core logic  
+- **FreeCodeCamp Weather Proxy API** – For live weather data  
 
-See also the list of [contributors](https://github.com/kylelobo/The-Documentation-Compendium/contributors)
-who participated in this project.
+---
 
-## 🎉 Acknowledgments <a name = "acknowledgments"></a>
+## 🙌 Acknowledgments
+- Inspired by **FreeCodeCamp’s Front End Development Libraries Project**  
+- Special thanks to the **React** and **Vite** communities  
+- Background images by **[Unsplash](https://unsplash.com/)**  
+- Icons & emojis by **[EmojiPedia](https://emojipedia.org/)**  
 
-- Hat tip to anyone whose code was used
-- Inspiration
-- References
+---
+
+## 📝 License
+This project is licensed under the **MIT License** – you are free to use, modify, and distribute it.
+
+---
+
+## 👤 Author
+- **Landoh Clansy**  
+- GitHub: [@Stabat47](https://github.com/Stabat47)
+
